@@ -7,8 +7,8 @@
 
 ## دانلود نسخه رایگان (Free Edition — v4.1)
 
-- **دانلود مستقیم APK (نسخه ۴.۱):** [MatnPardaz-free-4.1.apk](https://github.com/Alireza7585/MatnPardaz/releases/download/v4.1/MatnPardaz-free-4.1.apk)
-- **صفحه تمامی نسخه‌ها (Releases):** [MatnPardaz Releases](https://github.com/Alireza7585/MatnPardaz/releases/latest)
+- **دانلود مستقیم APK (نسخه ۴.۱):** [MatnPardaz-free-4.1.apk](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.1/MatnPardaz-free-4.1.apk)
+- **صفحه تمامی نسخه‌ها (Releases):** [MatnPardaz Releases](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/latest)
 - **Package ID:** `com.alirezatools.matnpardaz.free` (`versionCode = 40100`, `7,402,049` bytes)
 - **SHA-256:** `3328899ECDCB2989CE4ED69B9E9C70C1A65BDDD7BBE85483C279080C9977EA72`
 
@@ -19,8 +19,8 @@
 
 ## دانلود نسخه ویندوز | Windows Desktop Download (v4.1)
 
-- **دانلود مستقیم نسخه دسکتاپ ویندوز (۶۴ بیتی، قابل حمل / Portable `.exe`):** [MatnPardaz-Windows-4.1.exe](https://github.com/Alireza7585/MatnPardaz/releases/download/v4.1/MatnPardaz-Windows-4.1.exe)
-- **Direct Download (64-bit Windows Portable `.exe`):** [MatnPardaz-Windows-4.1.exe](https://github.com/Alireza7585/MatnPardaz/releases/download/v4.1/MatnPardaz-Windows-4.1.exe)
+- **دانلود مستقیم نسخه دسکتاپ ویندوز (۶۴ بیتی، قابل حمل / Portable `.exe`):** [MatnPardaz-Windows-4.1.exe](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.1/MatnPardaz-Windows-4.1.exe)
+- **Direct Download (64-bit Windows Portable `.exe`):** [MatnPardaz-Windows-4.1.exe](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.1/MatnPardaz-Windows-4.1.exe)
 - **حجم فایل | File Size:** `~25.8 MB` (`27,088,384` bytes)
 - **SHA-256:** `73DFA43B6F44D4C6054C585C7A85520E2314AC54F5A98E41839859DA32D7301D`
 - **دوره آزمایشی و لایسنس | Trial & Licensing:** شامل **۲ ساعت دوره آزمایشی فعال (2-hour active trial)** و **فعال‌سازی آفلاین لایسنس Ed25519** متصل به شناسه دستگاه (**offline Ed25519 license activation bound to Machine ID**).
