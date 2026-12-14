@@ -17,6 +17,16 @@
 
 ---
 
+## دانلود نسخه ویندوز | Windows Desktop Download (v4.1)
+
+- **دانلود مستقیم نسخه دسکتاپ ویندوز (۶۴ بیتی، قابل حمل / Portable `.exe`):** [MatnPardaz-Windows-4.1.exe](https://github.com/Alireza7585/MatnPardaz/releases/download/v4.1/MatnPardaz-Windows-4.1.exe)
+- **Direct Download (64-bit Windows Portable `.exe`):** [MatnPardaz-Windows-4.1.exe](https://github.com/Alireza7585/MatnPardaz/releases/download/v4.1/MatnPardaz-Windows-4.1.exe)
+- **حجم فایل | File Size:** `~25.8 MB` (`27,088,384` bytes)
+- **SHA-256:** `73DFA43B6F44D4C6054C585C7A85520E2314AC54F5A98E41839859DA32D7301D`
+- **دوره آزمایشی و لایسنس | Trial & Licensing:** شامل **۲ ساعت دوره آزمایشی فعال (2-hour active trial)** و **فعال‌سازی آفلاین لایسنس Ed25519** متصل به شناسه دستگاه (**offline Ed25519 license activation bound to Machine ID**).
+
+---
+
 ## ویژگی‌های حریم خصوصی و امنیتی | Privacy & Offline Guarantee
 - **۱۰۰٪ آفلاین (`0` مجوز اینترنت):** بدون ارسال هیچ داده یا متن به سرور، بدون ردیابی و بدون تبلیغات.
 - **دسترسی حداقلی:** بدون درخواست مجوزهای گسترده حافظه (`READ/WRITE/MANAGE_EXTERNAL_STORAGE`)؛ صرفاً استفاده از سیستم انتخابگر امن اندروید (`SAF` / `Photo Picker`).
