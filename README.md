@@ -1,4 +1,4 @@
-# MatnPardaz — متن‌پرداز
+# MatnPardaz - متن‌پرداز
 
 <div dir="rtl">
 
@@ -10,18 +10,18 @@
 | پلتفرم | نسخه | فایل دانلود | حجم |
 | :--- | :--- | :--- | :--- |
 | ویندوز ۱۰ و ۱۱، ۶۴ بیتی | نسخه دسکتاپ با ۲ ساعت دوره آزمایشی و لایسنس آفلاین | [`MatnPardaz-Windows-4.1.exe`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.1/MatnPardaz-Windows-4.1.exe) | حدود ۲۵٫۸ مگابایت |
-| اندروید ۸ به بالا | نسخه رایگان — انتشار ۴.۲ | [`MatnPardaz-free-4.2.apk`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.2/MatnPardaz-free-4.2.apk) | حدود ۶٫۱۳ مگابایت |
-| اندروید در کافه‌بازار | نسخه کامل و ویژه | [مشاهده در کافه‌بازار](https://cafebazaar.ir/app/com.alirezatools.matnpardaz) | — |
+| اندروید ۸ به بالا | نسخه رایگان - انتشار ۴.۲ | [`MatnPardaz-free-4.2.apk`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.2/MatnPardaz-free-4.2.apk) | حدود ۶٫۱۳ مگابایت |
+| اندروید در کافه‌بازار | نسخه کامل و ویژه | [مشاهده در کافه‌بازار](https://cafebazaar.ir/app/com.alirezatools.matnpardaz) | - |
 
-- **شناسه اعتبارسنجی نسخه اندروید:** `MatnPardaz-free-4.2.apk` — `8c42130223358dadca305f76c7934663d28a2f99675bea1373ae63dd4bee919a`
-- **شناسه اعتبارسنجی نسخه ویندوز:** `MatnPardaz-Windows-4.1.exe` — `73DFA43B6F44D4C6054C585C7A85520E2314AC54F5A98E41839859DA32D7301D`
+- **شناسه اعتبارسنجی نسخه اندروید:** `MatnPardaz-free-4.2.apk` - `8c42130223358dadca305f76c7934663d28a2f99675bea1373ae63dd4bee919a`
+- **شناسه اعتبارسنجی نسخه ویندوز:** `MatnPardaz-Windows-4.1.exe` - `73DFA43B6F44D4C6054C585C7A85520E2314AC54F5A98E41839859DA32D7301D`
 - [مشاهده تمامی انتشارها](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/latest)
 
 ## ویژگی‌های اصلی
 
 - **کاملاً آفلاین و امن:** در اندروید کاملاً آفلاین و بدون نیاز به اینترنت و بدون درخواست مجوزهای گسترده حافظه؛ صرفاً با انتخابگر امن فایل سیستم عامل، بدون ارسال داده به سرور، بدون ردیابی و بدون تبلیغات.
 - **نسخه دسکتاپ ویندوز:** فایل اجرایی قابل حمل ۶۴ بیتی بدون نیاز به نصب، دارای ۲ ساعت دوره آزمایشی رایگان و فعال‌سازی آفلاین لایسنس متصل به شناسه دستگاه.
-- **رابط کاربری دوزبانه:** پشتیبانی کامل از فارسی راست‌به‌چپ و انگلیسی چپ‌به‌راست با امکان تغییر آنی زبان در تنظیمات (نسخه اندروید).
+- **رابط کاربری دوزبانه:** پشتیبانی کامل از فارسی راست‌به‌چپ و انگلیسی چپ‌به‌راست با امکان تغییر آنی زبان در تنظیمات.
 - **پردازش و ویراستاری متن:** پاک‌سازی و استانداردسازی متن فارسی، ۱۶ قانون دستی، ویرایش زیرنویس فیلم و ذخیره مستقیم فایل.
 - **نامه‌نگاری رسمی:** ۵۸ قالب استاندارد فارسی و ۵۸ قالب استاندارد انگلیسی با خروجی فایل ورد، پی‌دی‌اف و نامه‌نگاری گروهی در نسخه کامل و دسکتاپ.
 - **تشخیص متن هوش مصنوعی:** تحلیل نشانه‌های نوشتار انسانی و ماشینی، علامت‌گذاری جملات و تهیه گزارش تحلیلی.
@@ -51,15 +51,15 @@
 
 ## English Overview
 
-**Nino Software Group** — Offline Text, Letter, AI, Image, PDF & Utility Suite for Windows & Android.
+**Nino Software Group** - Offline Text, Letter, AI, Image, PDF & Utility Suite for Windows & Android.
 
 ### Direct Downloads
 
 | Platform | Edition | Download | Size |
 | :--- | :--- | :--- | :--- |
-| Windows 10/11 (64-bit) | Desktop Portable — 2-hour active trial & offline Ed25519 license | [`MatnPardaz-Windows-4.1.exe`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.1/MatnPardaz-Windows-4.1.exe) | ~25.8 MB (`27,088,384` bytes) |
-| Android 8.0+ | Free Edition — `v4.2` | [`MatnPardaz-free-4.2.apk`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.2/MatnPardaz-free-4.2.apk) | ~6.13 MB (`6,430,510` bytes) |
-| Android on Cafe Bazaar | Pro Edition | [Get MatnPardaz Pro on Cafe Bazaar](https://cafebazaar.ir/app/com.alirezatools.matnpardaz) | — |
+| Windows 10/11 (64-bit) | Desktop Portable - 2-hour active trial & offline Ed25519 license | [`MatnPardaz-Windows-4.1.exe`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.1/MatnPardaz-Windows-4.1.exe) | ~25.8 MB (`27,088,384` bytes) |
+| Android 8.0+ | Free Edition - `v4.2` | [`MatnPardaz-free-4.2.apk`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.2/MatnPardaz-free-4.2.apk) | ~6.13 MB (`6,430,510` bytes) |
+| Android on Cafe Bazaar | Pro Edition | [Get MatnPardaz Pro on Cafe Bazaar](https://cafebazaar.ir/app/com.alirezatools.matnpardaz) | - |
 
 - **Android Free SHA-256:** `8c42130223358dadca305f76c7934663d28a2f99675bea1373ae63dd4bee919a`
 - **Windows Desktop SHA-256:** `73DFA43B6F44D4C6054C585C7A85520E2314AC54F5A98E41839859DA32D7301D`
@@ -72,7 +72,7 @@
 - **Bilingual UI:** Full Persian RTL and English LTR interface with instant language switching in settings.
 - **Text Processing & Official Letters:** Standard and custom text cleaning rules, SRT subtitle tools, and 58 Persian + 58 English formal A4 letter templates with `.docx`, PDF, and Mail Merge export.
 - **2026 AI Writing Pattern Detector:** Sentence-level analysis, human-writing signals, and report export.
-- **33 Offline Utilities:** Real installment interest and APR calculator, photo collage, Persian PDF text extraction, PDF compression & encryption, unit/calendar converters, password/QR tools, and biometric vault — Android Free Package ID `com.alirezatools.matnpardaz.free`, `v4.2`.
+- **33 Offline Utilities:** Real installment interest and APR calculator, photo collage, Persian PDF text extraction, PDF compression & encryption, unit/calendar converters, password/QR tools, and biometric vault - Android Free Package ID `com.alirezatools.matnpardaz.free`, `v4.2`.
 
 ### Support
 
