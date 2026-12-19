@@ -2,19 +2,19 @@
 
 <div dir="rtl">
 
-**گروه نرم‌افزاری نینو**  
+**گروه نرم‌افزاری نینو**
 مجموعه ابزارهای کاملاً آفلاین برای پردازش متن، نامه‌نگاری رسمی، تشخیص متن هوش مصنوعی، ویرایش تصویر، کار با پی‌دی‌اف و محاسبات کاربردی برای ویندوز و اندروید.
 
 ## دانلود مستقیم
 
 | پلتفرم | نسخه | فایل دانلود | حجم |
 | :--- | :--- | :--- | :--- |
-| ویندوز ۱۰ و ۱۱، ۶۴ بیتی | نسخه دسکتاپ با ۲ ساعت دوره آزمایشی و لایسنس آفلاین | [`MatnPardaz-Windows-4.1.exe`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.1/MatnPardaz-Windows-4.1.exe) | حدود ۲۵٫۸ مگابایت |
-| اندروید ۸ به بالا | نسخه رایگان - انتشار ۴.۲ | [`MatnPardaz-free-4.2.apk`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.2/MatnPardaz-free-4.2.apk) | حدود ۶٫۱۳ مگابایت |
+| ویندوز ۱۰ و ۱۱، ۶۴ بیتی | نسخه دسکتاپ با ۲ ساعت دوره آزمایشی و لایسنس آفلاین | [`MatnPardaz-Windows-4.2.1.exe`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.2.1/MatnPardaz-Windows-4.2.1.exe) | حدود ۲۵٫۹۳ مگابایت |
+| اندروید ۸ به بالا | نسخه رایگان - انتشار ۴.۲.۱ | [`MatnPardaz-free-4.2.1.apk`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.2.1/MatnPardaz-free-4.2.1.apk) | حدود ۶٫۱۵ مگابایت |
 | اندروید در کافه‌بازار | نسخه کامل و ویژه | [مشاهده در کافه‌بازار](https://cafebazaar.ir/app/com.alirezatools.matnpardaz) | - |
 
-- **شناسه اعتبارسنجی نسخه اندروید:** `MatnPardaz-free-4.2.apk` - `8c42130223358dadca305f76c7934663d28a2f99675bea1373ae63dd4bee919a`
-- **شناسه اعتبارسنجی نسخه ویندوز:** `MatnPardaz-Windows-4.1.exe` - `73DFA43B6F44D4C6054C585C7A85520E2314AC54F5A98E41839859DA32D7301D`
+- **شناسه اعتبارسنجی نسخه اندروید:** `MatnPardaz-free-4.2.1.apk` - `b56cf5d95c35a748f5f6ef0ca6bb46e91a4f4c341f70e9f360de043ee5e10d79`
+- **شناسه اعتبارسنجی نسخه ویندوز:** `MatnPardaz-Windows-4.2.1.exe` - `d8170e5a42d0e5b2f753d9e3f30e26ba993cbfe4bc6c1c82a874e0fb2dd7b194`
 - [مشاهده تمامی انتشارها](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/latest)
 
 ## ویژگی‌های اصلی
@@ -57,12 +57,12 @@
 
 | Platform | Edition | Download | Size |
 | :--- | :--- | :--- | :--- |
-| Windows 10/11 (64-bit) | Desktop Portable - 2-hour active trial & offline Ed25519 license | [`MatnPardaz-Windows-4.1.exe`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.1/MatnPardaz-Windows-4.1.exe) | ~25.8 MB (`27,088,384` bytes) |
-| Android 8.0+ | Free Edition - `v4.2` | [`MatnPardaz-free-4.2.apk`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.2/MatnPardaz-free-4.2.apk) | ~6.13 MB (`6,430,510` bytes) |
+| Windows 10/11 (64-bit) | Desktop Portable - 2-hour active trial & offline Ed25519 license | [`MatnPardaz-Windows-4.2.1.exe`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.2.1/MatnPardaz-Windows-4.2.1.exe) | ~25.9 MB (`27,186,688` bytes) |
+| Android 8.0+ | Free Edition - `v4.2.1` | [`MatnPardaz-free-4.2.1.apk`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.2.1/MatnPardaz-free-4.2.1.apk) | ~6.15 MB (`6,446,892` bytes) |
 | Android on Cafe Bazaar | Pro Edition | [Get MatnPardaz Pro on Cafe Bazaar](https://cafebazaar.ir/app/com.alirezatools.matnpardaz) | - |
 
-- **Android Free SHA-256:** `8c42130223358dadca305f76c7934663d28a2f99675bea1373ae63dd4bee919a`
-- **Windows Desktop SHA-256:** `73DFA43B6F44D4C6054C585C7A85520E2314AC54F5A98E41839859DA32D7301D`
+- **Android Free SHA-256:** `b56cf5d95c35a748f5f6ef0ca6bb46e91a4f4c341f70e9f360de043ee5e10d79`
+- **Windows Desktop SHA-256:** `d8170e5a42d0e5b2f753d9e3f30e26ba993cbfe4bc6c1c82a874e0fb2dd7b194`
 - [View All Releases](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/latest)
 
 ### Key Features
@@ -72,7 +72,7 @@
 - **Bilingual UI:** Full Persian RTL and English LTR interface with instant language switching in settings.
 - **Text Processing & Official Letters:** Standard and custom text cleaning rules, SRT subtitle tools, and 58 Persian + 58 English formal A4 letter templates with `.docx`, PDF, and Mail Merge export.
 - **2026 AI Writing Pattern Detector:** Sentence-level analysis, human-writing signals, and report export.
-- **33 Offline Utilities:** Real installment interest and APR calculator, photo collage, Persian PDF text extraction, PDF compression & encryption, unit/calendar converters, password/QR tools, and biometric vault - Android Free Package ID `com.alirezatools.matnpardaz.free`, `v4.2`.
+- **33 Offline Utilities:** Real installment interest and APR calculator, photo collage, Persian PDF text extraction, PDF compression & encryption, unit/calendar converters, password/QR tools, and biometric vault - Android Free Package ID `com.alirezatools.matnpardaz.free`, `v4.2.1`.
 
 ### Support
 
