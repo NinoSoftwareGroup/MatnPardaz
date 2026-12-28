@@ -8,12 +8,12 @@
 
 | پلتفرم | نسخه | فایل دانلود | حجم |
 | :--- | :--- | :--- | :--- |
-| ویندوز ۱۰ و ۱۱، ۶۴ بیتی | نسخه دسکتاپ با ۲ ساعت دوره آزمایشی و لایسنس آفلاین | [`MatnPardaz-Windows-4.3.exe`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.3/MatnPardaz-Windows-4.3.exe) | حدود ۲۵٫۹۵ مگابایت |
+| ویندوز ۱۰ و ۱۱، ۶۴ بیتی | نسخه دسکتاپ با ۲ ساعت دوره آزمایشی و لایسنس آفلاین | [`MatnPardaz-Windows-4.3.exe`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.3/MatnPardaz-Windows-4.3.exe) | حدود ۲۵٫۸۹ مگابایت |
 | اندروید ۸ به بالا | نسخه رایگان - انتشار ۴.۳ | [`MatnPardaz-free-4.3.apk`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.3/MatnPardaz-free-4.3.apk) | حدود ۶٫۱۵ مگابایت |
 | اندروید در کافه‌بازار | نسخه کامل و ویژه | [مشاهده در کافه‌بازار](https://cafebazaar.ir/app/com.alirezatools.matnpardaz) | - |
 
 - **شناسه اعتبارسنجی نسخه اندروید:** `MatnPardaz-free-4.3.apk` - `ee17703a831b864b01a0dc4afed89a4c9c6eb183407d9283149cdac018f29e1e`
-- **شناسه اعتبارسنجی نسخه ویندوز:** `MatnPardaz-Windows-4.3.exe` - `49823317defb4834bd9afaefafeca100d3d068a8ff6c58182566c9a347f6c6ec`
+- **شناسه اعتبارسنجی نسخه ویندوز:** `MatnPardaz-Windows-4.3.exe` - `080efe44d4e472f9558e42fb4a28d6f7bc6f3fb90dc0e14181cf9db03c36c591`
 - [مشاهده تمامی انتشارها](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/latest)
 - [دیگر برنامه‌های گروه نرم‌افزاری نینو در کافه‌بازار](https://cafebazaar.ir/developer/nino_software_group)
 
@@ -56,12 +56,12 @@
 
 | Platform | Edition | Download | Size |
 | :--- | :--- | :--- | :--- |
-| Windows 10/11 (64-bit) | Desktop Portable - 2-hour active trial & offline Ed25519 license | [`MatnPardaz-Windows-4.3.exe`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.3/MatnPardaz-Windows-4.3.exe) | ~25.95 MB (`27,207,168` bytes) |
+| Windows 10/11 (64-bit) | Desktop Portable - 2-hour active trial & offline Ed25519 license | [`MatnPardaz-Windows-4.3.exe`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.3/MatnPardaz-Windows-4.3.exe) | ~25.89 MB (`27,145,216` bytes) |
 | Android 8.0+ | Free Edition - `v4.3` | [`MatnPardaz-free-4.3.apk`](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/download/v4.3/MatnPardaz-free-4.3.apk) | ~6.15 MB (`6,447,059` bytes) |
 | Android on Cafe Bazaar | Pro Edition | [Get MatnPardaz Pro on Cafe Bazaar](https://cafebazaar.ir/app/com.alirezatools.matnpardaz) | - |
 
 - **Android Free SHA-256:** `ee17703a831b864b01a0dc4afed89a4c9c6eb183407d9283149cdac018f29e1e`
-- **Windows Desktop SHA-256:** `49823317defb4834bd9afaefafeca100d3d068a8ff6c58182566c9a347f6c6ec`
+- **Windows Desktop SHA-256:** `080efe44d4e472f9558e42fb4a28d6f7bc6f3fb90dc0e14181cf9db03c36c591`
 - [View All Releases](https://github.com/NinoSoftwareGroup/MatnPardaz/releases/latest)
 - [More Apps by Nino Software Group on Cafe Bazaar](https://cafebazaar.ir/developer/nino_software_group)
 
