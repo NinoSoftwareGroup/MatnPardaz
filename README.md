@@ -42,7 +42,6 @@
 
 - **کانال تلگرام:** https://t.me/MatnPardazFarsi
 - **پشتیبانی تلگرام:** https://t.me/MatnPardazSupport
-- **پشتیبانی بله:** https://ble.ir/MatnPardazSupport
 - **ایمیل پشتیبانی:** `matnpardazsupport@gmail.com`
 
 </div>
