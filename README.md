@@ -78,5 +78,4 @@
 
 - **Telegram Channel:** https://t.me/MatnPardazFarsi
 - **Telegram Support:** https://t.me/MatnPardazSupport
-- **Bale Support:** https://ble.ir/MatnPardazSupport
 - **Email:** `matnpardazsupport@gmail.com`
